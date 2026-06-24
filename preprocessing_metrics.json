@@ -1,0 +1,212 @@
+{
+  "corpus_source": {
+    "database": "Scopus",
+    "export_date": "2026-05-23",
+    "search_scope": "TITLE-ABS-KEY",
+    "language": "English",
+    "raw_records": 3645
+  },
+  "exclusions": {
+    "missing_title_or_abstract": 0,
+    "abstract_shorter_than_50_chars": 23,
+    "zero_tokens_after_preprocessing": 0,
+    "total_excluded": 23,
+    "final_corpus_size": 3622,
+    "retention_rate_pct": 99.37
+  },
+  "temporal_coverage": {
+    "year_min": 2011,
+    "year_max": 2026,
+    "year_distribution": {
+      "2011": 5,
+      "2012": 1,
+      "2013": 7,
+      "2014": 8,
+      "2015": 14,
+      "2016": 11,
+      "2017": 31,
+      "2018": 52,
+      "2019": 87,
+      "2020": 158,
+      "2021": 295,
+      "2022": 414,
+      "2023": 511,
+      "2024": 627,
+      "2025": 954,
+      "2026": 447
+    },
+    "pre_2020_n": 216,
+    "post_2020_n": 3406,
+    "post_2022_n": 2953
+  },
+  "document_types": {
+    "Article": 1808,
+    "Conference paper": 1386,
+    "Book chapter": 172,
+    "Review": 169,
+    "Conference review": 87
+  },
+  "text_fields_used": [
+    "Title",
+    "Abstract"
+  ],
+  "preprocessing_pipeline": [
+    "Unicode NFKC normalization and encoding repair",
+    "Lowercasing",
+    "HTML tag, URL, and email removal",
+    "Non-alphabetic character removal (retain a\u2013z tokens)",
+    "NLTK Punkt word tokenization",
+    "spaCy en_core_web_sm lemmatization (NER/parser disabled)",
+    "Stopword removal: NLTK English (179) + domain/topic lexicon",
+    "Minimum token length = 2 characters",
+    "Title and abstract concatenated prior to token filtering"
+  ],
+  "stopword_counts": {
+    "nltk_english": 198,
+    "domain_topic": 285,
+    "total_unique_stopwords": 482
+  },
+  "token_statistics": {
+    "total_tokens": 363178,
+    "mean_tokens_per_document": 100.27,
+    "median_tokens_per_document": 93.0,
+    "sd_tokens_per_document": 42.81,
+    "min_tokens_per_document": 15,
+    "max_tokens_per_document": 791,
+    "q1_tokens": 73.0,
+    "q3_tokens": 118.0
+  },
+  "vocabulary": {
+    "unique_lemmas": 16142,
+    "type_token_ratio": 0.0444,
+    "hapax_legomena": 6630,
+    "hapax_ratio": 0.4107,
+    "top_30_terms": [
+      [
+        "detection",
+        4402
+      ],
+      [
+        "health",
+        3726
+      ],
+      [
+        "covid",
+        2400
+      ],
+      [
+        "literacy",
+        1784
+      ],
+      [
+        "identify",
+        1753
+      ],
+      [
+        "learning",
+        1744
+      ],
+      [
+        "feature",
+        1704
+      ],
+      [
+        "detect",
+        1491
+      ],
+      [
+        "accuracy",
+        1443
+      ],
+      [
+        "twitter",
+        1332
+      ],
+      [
+        "post",
+        1319
+      ],
+      [
+        "credibility",
+        1303
+      ],
+      [
+        "language",
+        1285
+      ],
+      [
+        "relate",
+        1257
+      ],
+      [
+        "text",
+        1223
+      ],
+      [
+        "machine",
+        1197
+      ],
+      [
+        "fact",
+        1133
+      ],
+      [
+        "real",
+        1091
+      ],
+      [
+        "influence",
+        1074
+      ],
+      [
+        "video",
+        1074
+      ],
+      [
+        "deep",
+        1064
+      ],
+      [
+        "image",
+        1061
+      ],
+      [
+        "ai",
+        971
+      ],
+      [
+        "trust",
+        962
+      ],
+      [
+        "learn",
+        952
+      ],
+      [
+        "vaccine",
+        948
+      ],
+      [
+        "tweet",
+        945
+      ],
+      [
+        "enhance",
+        944
+      ],
+      [
+        "increase",
+        932
+      ],
+      [
+        "pandemic",
+        912
+      ]
+    ]
+  },
+  "abstract_length_chars": {
+    "mean": 1483.3,
+    "median": 1393.0,
+    "sd": 559.9
+  }
+}

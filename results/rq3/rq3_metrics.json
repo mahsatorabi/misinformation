@@ -1,0 +1,97 @@
+{
+  "n_documents": 3622,
+  "integrated_rate": 0.5568746548868029,
+  "siloed_rate": 0.4431253451131971,
+  "n_integrated": 2017,
+  "mean_n_themes": 1.8103257868580895,
+  "mean_entropy": 0.8893435220685852,
+  "silhouette": 0.107880599796772,
+  "chi_square_period": {
+    "chi2": 7.119637647973262,
+    "p_value": 0.02844397761384794,
+    "cramers_v": 0.04433581767455846,
+    "table": {
+      "0": {
+        "post_2020": 183,
+        "post_2022": 1339,
+        "pre_2020": 83
+      },
+      "1": {
+        "post_2020": 270,
+        "post_2022": 1614,
+        "pre_2020": 133
+      }
+    }
+  },
+  "mw_entropy_p": 0.9394610439448494,
+  "centroid_det_cred": 0.7645887136459351,
+  "integrated_pre2020": 0.6157407407407407,
+  "integrated_post2022": 0.5465628174737555,
+  "top_pairs": [
+    {
+      "theme_a": "Credibility",
+      "theme_b": "Diffusion",
+      "count": 879,
+      "rate": 0.24268360022087246
+    },
+    {
+      "theme_a": "Detection",
+      "theme_b": "Credibility",
+      "count": 832,
+      "rate": 0.22970734400883489
+    },
+    {
+      "theme_a": "Credibility",
+      "theme_b": "Literacy",
+      "count": 734,
+      "rate": 0.2026504693539481
+    },
+    {
+      "theme_a": "Detection",
+      "theme_b": "Diffusion",
+      "count": 641,
+      "rate": 0.17697404748757592
+    },
+    {
+      "theme_a": "Literacy",
+      "theme_b": "Diffusion",
+      "count": 420,
+      "rate": 0.11595803423522916
+    },
+    {
+      "theme_a": "Detection",
+      "theme_b": "Literacy",
+      "count": 184,
+      "rate": 0.05080066261733849
+    }
+  ],
+  "centroid_similarity": {
+    "Detection": {
+      "Detection": 0.9999999403953552,
+      "Credibility": 0.7645887136459351,
+      "Literacy": 0.5872247219085693,
+      "Diffusion": 0.7965571880340576
+    },
+    "Credibility": {
+      "Detection": 0.7645887136459351,
+      "Credibility": 1.0,
+      "Literacy": 0.8958433270454407,
+      "Diffusion": 0.9292192459106445
+    },
+    "Literacy": {
+      "Detection": 0.5872247219085693,
+      "Credibility": 0.8958433270454407,
+      "Literacy": 0.9999999403953552,
+      "Diffusion": 0.8020719885826111
+    },
+    "Diffusion": {
+      "Detection": 0.7965571880340576,
+      "Credibility": 0.9292192459106445,
+      "Literacy": 0.8020719885826111,
+      "Diffusion": 1.0
+    }
+  },
+  "detection_siloed_rate": 0.6449912126537787,
+  "det_lit_coactivation": 0.0508006626173384,
+  "cred_diff_coactivation": 0.2426836002208724
+}

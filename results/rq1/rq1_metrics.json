@@ -1,0 +1,142 @@
+{
+  "n_documents": 3622,
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "sbert_keyword_agreement": 0.7266703478741027,
+  "mean_diagonal_corr": 0.6497285420779825,
+  "chi_square_tests": [
+    {
+      "comparison": "pre_2020_vs_post_2020",
+      "chi2": 7.085210765101138,
+      "p_value": 0.13145316345006428,
+      "dof": 4,
+      "cramers_v": 0.10291136248152771,
+      "contingency": {
+        "Credibility": {
+          "post_2020": 127,
+          "pre_2020": 56
+        },
+        "Detection": {
+          "post_2020": 174,
+          "pre_2020": 77
+        },
+        "Diffusion": {
+          "post_2020": 64,
+          "pre_2020": 48
+        },
+        "Literacy": {
+          "post_2020": 83,
+          "pre_2020": 33
+        },
+        "Verification": {
+          "post_2020": 5,
+          "pre_2020": 2
+        }
+      }
+    },
+    {
+      "comparison": "pre_2020_vs_post_2022",
+      "chi2": 35.598778055761734,
+      "p_value": 3.4991881829693545e-07,
+      "dof": 4,
+      "cramers_v": 0.1059879338080246,
+      "contingency": {
+        "Credibility": {
+          "post_2022": 580,
+          "pre_2020": 56
+        },
+        "Detection": {
+          "post_2022": 1456,
+          "pre_2020": 77
+        },
+        "Diffusion": {
+          "post_2022": 321,
+          "pre_2020": 48
+        },
+        "Literacy": {
+          "post_2022": 562,
+          "pre_2020": 33
+        },
+        "Verification": {
+          "post_2022": 34,
+          "pre_2020": 2
+        }
+      }
+    },
+    {
+      "comparison": "post_2020_vs_post_2022",
+      "chi2": 26.87391484943079,
+      "p_value": 2.108041772920177e-05,
+      "dof": 4,
+      "cramers_v": 0.08882662199770314,
+      "contingency": {
+        "Credibility": {
+          "post_2020": 127,
+          "post_2022": 580
+        },
+        "Detection": {
+          "post_2020": 174,
+          "post_2022": 1456
+        },
+        "Diffusion": {
+          "post_2020": 64,
+          "post_2022": 321
+        },
+        "Literacy": {
+          "post_2020": 83,
+          "post_2022": 562
+        },
+        "Verification": {
+          "post_2020": 5,
+          "post_2022": 34
+        }
+      }
+    }
+  ],
+  "mann_kendall": {
+    "detection_share": {
+      "S": 62.0,
+      "z": 2.9080608971990567,
+      "p_value": 0.003636775102385803,
+      "trend": "increasing"
+    },
+    "shift_index": {
+      "S": 42.0,
+      "z": 1.9545983079534643,
+      "p_value": 0.050630501200187306,
+      "trend": "increasing"
+    }
+  },
+  "segmented_regression_2020": {
+    "break_year": 2020,
+    "intercept": 0.4291945923828573,
+    "pre_slope": 0.03283968333606804,
+    "level_shift": -0.022081633840204524,
+    "slope_change": -0.017183149436385416,
+    "post_slope": 0.015656533899682627,
+    "r_squared": 0.4790042158006993
+  },
+  "segmented_regression_2022": {
+    "break_year": 2022,
+    "intercept": 0.4513779199718523,
+    "pre_slope": 0.027529444066275218,
+    "level_shift": 0.04709453056803664,
+    "slope_change": -0.03523270016638651,
+    "post_slope": -0.007703256100111289,
+    "r_squared": 0.48990293683818686
+  },
+  "mann_whitney_shift": {
+    "statistic": 367821.0,
+    "p_value": 0.9999173879623413
+  },
+  "bertopic_n_topics": 2,
+  "period_detection_shares": {
+    "pre_2020": 0.35648148148148145,
+    "post_2020": 0.47856723429242515,
+    "post_2022": 0.49305790721300374
+  },
+  "period_shift_index_mean": {
+    "pre_2020": 19.998258590698242,
+    "post_2020": 18.612869262695312,
+    "post_2022": 18.819198608398438
+  }
+}

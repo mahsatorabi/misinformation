@@ -1,0 +1,616 @@
+{
+  "n_documents": 3622,
+  "n_rq2_themes": 2903,
+  "n_other_themes": 719,
+  "chi_square_tests": [
+    {
+      "category": "legacy",
+      "chi2": 18.122189851085864,
+      "p_value": 0.00011609579072190815,
+      "cramers_v": 0.07900995601087973,
+      "table": {
+        "0": {
+          "Credibility": 494,
+          "Detection": 1168,
+          "Diffusion": 250
+        },
+        "1": {
+          "Credibility": 269,
+          "Detection": 539,
+          "Diffusion": 183
+        }
+      }
+    },
+    {
+      "category": "private",
+      "chi2": 25.30985332026231,
+      "p_value": 3.1917964151323886e-06,
+      "cramers_v": 0.09337299648562691,
+      "table": {
+        "0": {
+          "Credibility": 723,
+          "Detection": 1679,
+          "Diffusion": 420
+        },
+        "1": {
+          "Credibility": 40,
+          "Detection": 28,
+          "Diffusion": 13
+        }
+      }
+    },
+    {
+      "category": "visual",
+      "chi2": 52.81240529418339,
+      "p_value": 3.4035481766485662e-12,
+      "cramers_v": 0.13487903677829344,
+      "table": {
+        "0": {
+          "Credibility": 669,
+          "Detection": 1631,
+          "Diffusion": 408
+        },
+        "1": {
+          "Credibility": 94,
+          "Detection": 76,
+          "Diffusion": 25
+        }
+      }
+    },
+    {
+      "category": "private_visual",
+      "chi2": 68.8850476402502,
+      "p_value": 1.1010371230924258e-15,
+      "cramers_v": 0.1540419343797363,
+      "table": {
+        "0": {
+          "Credibility": 641,
+          "Detection": 1608,
+          "Diffusion": 399
+        },
+        "1": {
+          "Credibility": 122,
+          "Detection": 99,
+          "Diffusion": 34
+        }
+      }
+    }
+  ],
+  "fisher_tests": [
+    {
+      "comparison": "Detection_vs_Credibility",
+      "category": "legacy",
+      "rate_a": 0.3157586408904511,
+      "rate_b": 0.35255570117955437,
+      "odds_ratio": 0.8474626979681215,
+      "p_value": 0.07776004044964721
+    },
+    {
+      "comparison": "Detection_vs_Credibility",
+      "category": "private",
+      "rate_a": 0.016403046280023433,
+      "rate_b": 0.05242463958060288,
+      "odds_ratio": 0.3014294222751638,
+      "p_value": 1.6110645117610619e-06
+    },
+    {
+      "comparison": "Detection_vs_Credibility",
+      "category": "visual",
+      "rate_a": 0.04452255418863503,
+      "rate_b": 0.12319790301441677,
+      "odds_ratio": 0.33163311895847736,
+      "p_value": 1.1680407699012766e-11
+    },
+    {
+      "comparison": "Detection_vs_Credibility",
+      "category": "private_visual",
+      "rate_a": 0.05799648506151142,
+      "rate_b": 0.1598951507208388,
+      "odds_ratio": 0.3234799363836555,
+      "p_value": 5.595275545197378e-15
+    },
+    {
+      "comparison": "Detection_vs_Diffusion",
+      "category": "legacy",
+      "rate_a": 0.3157586408904511,
+      "rate_b": 0.4226327944572748,
+      "odds_ratio": 1.586226345083488,
+      "p_value": 4.0104070715694105e-05
+    },
+    {
+      "comparison": "Detection_vs_Diffusion",
+      "category": "private",
+      "rate_a": 0.016403046280023433,
+      "rate_b": 0.03002309468822171,
+      "odds_ratio": 1.8560374149659864,
+      "p_value": 0.07623478704276425
+    },
+    {
+      "comparison": "Detection_vs_Diffusion",
+      "category": "visual",
+      "rate_a": 0.04452255418863503,
+      "rate_b": 0.057736720554272515,
+      "odds_ratio": 1.3149832301341589,
+      "p_value": 0.25371366226949865
+    },
+    {
+      "comparison": "Detection_vs_Diffusion",
+      "category": "private_visual",
+      "rate_a": 0.05799648506151142,
+      "rate_b": 0.07852193995381063,
+      "odds_ratio": 1.3840662261714893,
+      "p_value": 0.1190011284905228
+    }
+  ],
+  "logistic_regression": [
+    {
+      "category": "legacy",
+      "intercept": -0.41368544795081313,
+      "coef_detection": -0.33756503950500055,
+      "coef_credibility": -0.23390970046376852,
+      "coef_year": -0.33397572095162115,
+      "reference_theme": "Diffusion"
+    },
+    {
+      "category": "private",
+      "intercept": -3.472293530801371,
+      "coef_detection": -0.6021238759915696,
+      "coef_credibility": 0.5657166103623744,
+      "coef_year": 0.013329960025467463,
+      "reference_theme": "Diffusion"
+    },
+    {
+      "category": "visual",
+      "intercept": -2.808668120316909,
+      "coef_detection": -0.4377943907237496,
+      "coef_credibility": 0.735777815333742,
+      "coef_year": 0.639593165024008,
+      "reference_theme": "Diffusion"
+    },
+    {
+      "category": "private_visual",
+      "intercept": -2.431658556062266,
+      "coef_detection": -0.4447016614249428,
+      "coef_credibility": 0.7395379374658732,
+      "coef_year": 0.40350271998078857,
+      "reference_theme": "Diffusion"
+    }
+  ],
+  "sbert_orientation_mean": {
+    "Detection": -0.696860134601593,
+    "Credibility": -0.24249199032783508,
+    "Diffusion": -0.22246617078781128
+  },
+  "platform_rates": [
+    {
+      "theme": "Detection",
+      "platform": "Twitter",
+      "category": "legacy",
+      "count": 463,
+      "rate": 0.27123608670181604,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Facebook",
+      "category": "legacy",
+      "count": 99,
+      "rate": 0.05799648506151142,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "YouTube",
+      "category": "legacy",
+      "count": 23,
+      "rate": 0.013473930872876391,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Reddit",
+      "category": "legacy",
+      "count": 28,
+      "rate": 0.016403046280023433,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Blog",
+      "category": "legacy",
+      "count": 19,
+      "rate": 0.011130638547158758,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Forum",
+      "category": "legacy",
+      "count": 26,
+      "rate": 0.015231400117164616,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "WhatsApp",
+      "category": "private",
+      "count": 17,
+      "rate": 0.00995899238429994,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Telegram",
+      "category": "private",
+      "count": 8,
+      "rate": 0.0046865846514352666,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Signal",
+      "category": "private",
+      "count": 0,
+      "rate": 0.0,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "WeChat",
+      "category": "private",
+      "count": 3,
+      "rate": 0.0017574692442882249,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Messenger",
+      "category": "private",
+      "count": 3,
+      "rate": 0.0017574692442882249,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "TikTok",
+      "category": "visual",
+      "count": 12,
+      "rate": 0.007029876977152899,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Instagram",
+      "category": "visual",
+      "count": 48,
+      "rate": 0.028119507908611598,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Snapchat",
+      "category": "visual",
+      "count": 0,
+      "rate": 0.0,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Pinterest",
+      "category": "visual",
+      "count": 0,
+      "rate": 0.0,
+      "N": 1707
+    },
+    {
+      "theme": "Detection",
+      "platform": "Video/Image",
+      "category": "visual",
+      "count": 23,
+      "rate": 0.013473930872876391,
+      "N": 1707
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Twitter",
+      "category": "legacy",
+      "count": 176,
+      "rate": 0.2306684141546527,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Facebook",
+      "category": "legacy",
+      "count": 98,
+      "rate": 0.12844036697247707,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "YouTube",
+      "category": "legacy",
+      "count": 57,
+      "rate": 0.07470511140235911,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Reddit",
+      "category": "legacy",
+      "count": 6,
+      "rate": 0.007863695937090432,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Blog",
+      "category": "legacy",
+      "count": 14,
+      "rate": 0.01834862385321101,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Forum",
+      "category": "legacy",
+      "count": 8,
+      "rate": 0.010484927916120577,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "WhatsApp",
+      "category": "private",
+      "count": 26,
+      "rate": 0.03407601572739188,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Telegram",
+      "category": "private",
+      "count": 4,
+      "rate": 0.005242463958060288,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Signal",
+      "category": "private",
+      "count": 1,
+      "rate": 0.001310615989515072,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "WeChat",
+      "category": "private",
+      "count": 7,
+      "rate": 0.009174311926605505,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Messenger",
+      "category": "private",
+      "count": 6,
+      "rate": 0.007863695937090432,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "TikTok",
+      "category": "visual",
+      "count": 40,
+      "rate": 0.05242463958060288,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Instagram",
+      "category": "visual",
+      "count": 65,
+      "rate": 0.08519003931847968,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Snapchat",
+      "category": "visual",
+      "count": 0,
+      "rate": 0.0,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Pinterest",
+      "category": "visual",
+      "count": 2,
+      "rate": 0.002621231979030144,
+      "N": 763
+    },
+    {
+      "theme": "Credibility",
+      "platform": "Video/Image",
+      "category": "visual",
+      "count": 9,
+      "rate": 0.011795543905635648,
+      "N": 763
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Twitter",
+      "category": "legacy",
+      "count": 140,
+      "rate": 0.3233256351039261,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Facebook",
+      "category": "legacy",
+      "count": 42,
+      "rate": 0.09699769053117784,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "YouTube",
+      "category": "legacy",
+      "count": 19,
+      "rate": 0.04387990762124711,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Reddit",
+      "category": "legacy",
+      "count": 11,
+      "rate": 0.025404157043879907,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Blog",
+      "category": "legacy",
+      "count": 3,
+      "rate": 0.006928406466512702,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Forum",
+      "category": "legacy",
+      "count": 10,
+      "rate": 0.023094688221709007,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "WhatsApp",
+      "category": "private",
+      "count": 10,
+      "rate": 0.023094688221709007,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Telegram",
+      "category": "private",
+      "count": 1,
+      "rate": 0.0023094688221709007,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Signal",
+      "category": "private",
+      "count": 0,
+      "rate": 0.0,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "WeChat",
+      "category": "private",
+      "count": 1,
+      "rate": 0.0023094688221709007,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Messenger",
+      "category": "private",
+      "count": 2,
+      "rate": 0.004618937644341801,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "TikTok",
+      "category": "visual",
+      "count": 10,
+      "rate": 0.023094688221709007,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Instagram",
+      "category": "visual",
+      "count": 15,
+      "rate": 0.03464203233256351,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Snapchat",
+      "category": "visual",
+      "count": 0,
+      "rate": 0.0,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Pinterest",
+      "category": "visual",
+      "count": 0,
+      "rate": 0.0,
+      "N": 433
+    },
+    {
+      "theme": "Diffusion",
+      "platform": "Video/Image",
+      "category": "visual",
+      "count": 4,
+      "rate": 0.009237875288683603,
+      "N": 433
+    }
+  ],
+  "theme_summary": [
+    {
+      "theme": "Detection",
+      "N": 1707,
+      "pct_legacy": 0.3157586408904511,
+      "n_legacy": 539,
+      "pct_private": 0.016403046280023433,
+      "n_private": 28,
+      "pct_visual": 0.04452255418863503,
+      "n_visual": 76,
+      "pct_private_visual": 0.05799648506151142,
+      "n_private_visual": 99,
+      "pct_any_platform": 0.3444639718804921,
+      "mean_n_platforms": 0.45225541886350323
+    },
+    {
+      "theme": "Credibility",
+      "N": 763,
+      "pct_legacy": 0.35255570117955437,
+      "n_legacy": 269,
+      "pct_private": 0.05242463958060288,
+      "n_private": 40,
+      "pct_visual": 0.12319790301441677,
+      "n_visual": 94,
+      "pct_private_visual": 0.1598951507208388,
+      "n_private_visual": 122,
+      "pct_any_platform": 0.436435124508519,
+      "mean_n_platforms": 0.6802096985583224
+    },
+    {
+      "theme": "Diffusion",
+      "N": 433,
+      "pct_legacy": 0.4226327944572748,
+      "n_legacy": 183,
+      "pct_private": 0.03002309468822171,
+      "n_private": 13,
+      "pct_visual": 0.057736720554272515,
+      "n_visual": 25,
+      "pct_private_visual": 0.07852193995381063,
+      "n_private_visual": 34,
+      "pct_any_platform": 0.46882217090069284,
+      "mean_n_platforms": 0.6189376443418014
+    }
+  ],
+  "twitter_rate_detection": 0.27123608670181604,
+  "twitter_rate_diffusion": 0.3233256351039261
+}

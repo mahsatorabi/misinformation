@@ -1,0 +1,7 @@
+theme_a,theme_b,count,rate
+Detection,Credibility,832,0.22970734400883489
+Detection,Literacy,184,0.05080066261733849
+Detection,Diffusion,641,0.17697404748757592
+Credibility,Literacy,734,0.2026504693539481
+Credibility,Diffusion,879,0.24268360022087246
+Literacy,Diffusion,420,0.11595803423522916
