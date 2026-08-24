@@ -1,0 +1,89 @@
+{
+  "n_documents": 3622,
+  "bertopic_params": {
+    "min_topic_size": 40,
+    "nr_topics": "auto",
+    "umap_n_neighbors": 15,
+    "umap_n_components": 5,
+    "umap_min_dist": 0.0,
+    "hdbscan_min_samples": 40
+  },
+  "hdbscan_raw_clusters": {
+    "n_clusters_excl_outliers": 2,
+    "n_outlier_docs": 36,
+    "outlier_pct": 0.9939260077305356,
+    "clusters": [
+      {
+        "label": 0,
+        "count": 3455,
+        "pct": 0.0
+      },
+      {
+        "label": 1,
+        "count": 131,
+        "pct": 0.0
+      },
+      {
+        "label": 0,
+        "count": 3455,
+        "pct": 0.0
+      },
+      {
+        "label": 1,
+        "count": 131,
+        "pct": 0.0
+      }
+    ]
+  },
+  "bertopic_final_topics": [
+    {
+      "topic_id": -1,
+      "count": 36,
+      "pct": 0.9939260077305356,
+      "top_words": [],
+      "mapped_theme": "Outlier"
+    },
+    {
+      "topic_id": 0,
+      "count": 3455,
+      "pct": 95.38928768636113,
+      "top_words": [
+        "covid19",
+        "public",
+        "platforms",
+        "spread",
+        "accuracy",
+        "authors",
+        "credibility",
+        "false",
+        "used",
+        "media platforms"
+      ],
+      "mapped_theme": "Credibility"
+    },
+    {
+      "topic_id": 1,
+      "count": 131,
+      "pct": 3.616786305908338,
+      "top_words": [
+        "deepfake",
+        "deepfakes",
+        "deepfake detection",
+        "video",
+        "manipulation",
+        "accuracy",
+        "visual",
+        "manipulated",
+        "dataset",
+        "ieee"
+      ],
+      "mapped_theme": "Detection"
+    }
+  ],
+  "topic_theme_mapping": {
+    "-1": "Outlier",
+    "0": "Credibility",
+    "1": "Detection"
+  },
+  "sensitivity_min_15_n_topics": 36
+}

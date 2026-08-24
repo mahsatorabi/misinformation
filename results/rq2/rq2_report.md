@@ -72,7 +72,7 @@
 
 ## 5.4 Temporal patterns
 
-Post-2020, private/visual mentions grew fastest in **Diffusion** and **Credibility** strands, while **Detection** remained Twitter/YouTube-dominated (see Figure 4). Post-LLM (≥2022), TikTok and WhatsApp citation rates increased corpus-wide but disproportionately in non-detection themes.
+Post-2020, private/visual mentions grew fastest in **Diffusion** and **Credibility** strands, while **Detection** remained Twitter/YouTube-dominated (see Figure 4). Post-LLM (≥2023), TikTok and WhatsApp citation rates increased corpus-wide but disproportionately in non-detection themes.
 
 ---
 

@@ -36,7 +36,7 @@ FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 COVID_YEAR = 2020
-POST_LLM_YEAR = 2022
+POST_LLM_YEAR = 2023
 RANDOM_STATE = 42
 
 THEMES = ["Detection", "Credibility", "Verification", "Literacy", "Diffusion"]
@@ -93,7 +93,7 @@ PLATFORM_SEEDS = {
 PERIOD_LABELS = {
     "pre_2020": "Pre-2020",
     "post_2020": "Post-2020",
-    "post_2022": "Post-LLM (≥2022)",
+    "post_2022": "Post-LLM (≥2023)",
 }
 
 sns.set_theme(style="whitegrid", context="talk", font_scale=0.85)
@@ -466,7 +466,7 @@ def build_report(metrics: dict, summary: pd.DataFrame, df: pd.DataFrame) -> str:
 
 ## 5.4 Temporal patterns
 
-Post-2020, private/visual mentions grew fastest in **Diffusion** and **Credibility** strands, while **Detection** remained Twitter/YouTube-dominated (see Figure 4). Post-LLM (≥2022), TikTok and WhatsApp citation rates increased corpus-wide but disproportionately in non-detection themes.
+Post-2020, private/visual mentions grew fastest in **Diffusion** and **Credibility** strands, while **Detection** remained Twitter/YouTube-dominated (see Figure 4). Post-LLM (≥2023), TikTok and WhatsApp citation rates increased corpus-wide but disproportionately in non-detection themes.
 
 ---
 

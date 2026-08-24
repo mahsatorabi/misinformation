@@ -5,7 +5,7 @@
 
 ## 4.1 Analytical design
 
-**Research question.** RQ1 asks whether the misinformation literature has reoriented from **automated detection** toward **credibility assessment, verification/fact-checking, literacy interventions, and diffusion/spread dynamics**, with particular acceleration after the COVID-19 infodemic (2020) and the post-LLM era (≥2022).
+**Research question.** RQ1 asks whether the misinformation literature has reoriented from **automated detection** toward **credibility assessment, verification/fact-checking, literacy interventions, and diffusion/spread dynamics**, with particular acceleration after the COVID-19 infodemic (2020) and the post-LLM era (≥2023).
 
 **Corpus.** *N* = 3,622 Scopus records (2011–2026), preprocessed as described in Section 3.
 
@@ -27,35 +27,35 @@ Five themes were defined *a priori*: Detection, Credibility, Verification, Liter
 
 **Answer: Partially — detection consolidated rather than declined; literacy grew; credibility/diffusion receded as primary orientations.**
 
-Contrary to a simple "away from detection" narrative, SBERT primary-theme assignment shows **detection share rising** from 35.6% (pre-2020, *n*=216) to 49.3% (post-LLM ≥2022, *n*=2953), peaking at 53.1% in 2025 (*n*=954). Non-detection themes collectively fell from 64.4% to 50.7%.
+Contrary to a simple "away from detection" narrative, SBERT primary-theme assignment shows **detection share rising** from 35.6% (pre-2020, *n*=216) to 49.7% (post-LLM ≥2022, *n*=2539), peaking at 53.1% in 2025 (*n*=954). Non-detection themes collectively fell from 64.4% to 50.3%.
 
-| Metric | Pre-2020 | Post-2020 (≥2020) | Post-LLM (≥2022) |
+| Metric | Pre-2020 | Post-2020 (≥2020) | Post-LLM (≥2023) |
 |--------|----------|-------------------|------------------|
-| Detection (primary share) | 35.6% | 47.9% | 49.3% |
-| Literacy (primary share) | 15.3% | 18.9% | 19.0% |
-| Credibility (primary share) | 25.9% | 20.8% | 19.6% |
-| Mean detection SBERT score | 0.315 | 0.416 | 0.425 |
+| Detection (primary share) | 35.6% | 47.9% | 49.7% |
+| Literacy (primary share) | 15.3% | 18.9% | 19.1% |
+| Credibility (primary share) | 25.9% | 20.8% | 19.8% |
+| Mean detection SBERT score | 0.315 | 0.416 | 0.431 |
 
 ### Primary theme shares by period
 
-| Theme | Pre-2020 | Post-LLM (≥2022) | Δ |
+| Theme | Pre-2020 | Post-LLM (≥2023) | Δ |
 |-------|----------|------------------|---|
-| Detection | 35.6% | 49.3% | +13.7% |
-| Credibility | 25.9% | 19.6% | -6.3% |
-| Verification | 0.9% | 1.2% | +0.2% |
-| Literacy | 15.3% | 19.0% | +3.8% |
-| Diffusion | 22.2% | 10.9% | -11.4% |
+| Detection | 35.6% | 49.7% | +14.1% |
+| Credibility | 25.9% | 19.8% | -6.1% |
+| Verification | 0.9% | 1.2% | +0.3% |
+| Literacy | 15.3% | 19.1% | +3.9% |
+| Diffusion | 22.2% | 10.1% | -12.1% |
 
 
 ### Mean SBERT theme probabilities (soft scores)
 
-| Theme | Pre-2020 | Post-LLM (≥2022) | Δ |
+| Theme | Pre-2020 | Post-LLM (≥2023) | Δ |
 |-------|----------|------------------|---|
-| Detection | 0.315 | 0.425 | +0.110 |
-| Credibility | 0.279 | 0.211 | -0.068 |
+| Detection | 0.315 | 0.431 | +0.116 |
+| Credibility | 0.279 | 0.210 | -0.069 |
 | Verification | 0.032 | 0.039 | +0.007 |
-| Literacy | 0.141 | 0.180 | +0.040 |
-| Diffusion | 0.233 | 0.144 | -0.089 |
+| Literacy | 0.141 | 0.181 | +0.041 |
+| Diffusion | 0.233 | 0.139 | -0.095 |
 
 
 **Interpretation summary.** (1) **Detection** intensified post-2020 as ML/LLM classification papers scaled. (2) **Literacy** is the only non-detection theme with consistent share gains (+3.8 pp). (3) **Verification** remains marginal (~1%) despite absolute growth. (4) **Credibility** and **Diffusion** declined as standalone primary themes, likely merging into hybrid health/detection frameworks. (5) **2026 early signal** (partial year): detection drops to 41.4% while literacy rises to 23.5%, hinting at a post-LLM reorientation.
@@ -64,23 +64,23 @@ Contrary to a simple "away from detection" narrative, SBERT primary-theme assign
 
 ## 4.3 Temporal dynamics
 
-**Detection share trend (Mann–Kendall, 2011–2026):** increasing (*z* = 2.91, *p* = 0.0036) — detection primary-share rose significantly over the full period, driven by post-2020 corpus expansion.
+**Detection share trend (Mann–Kendall, 2011–2026):** increasing (*z* = 3.05, *p* = 0.0023) — detection primary-share rose significantly over the full period, driven by post-2020 corpus expansion.
 
-**Shift index trend (Mann–Kendall):** increasing (*z* = 1.95, *p* = 0.0506) — borderline; period means actually fell from 20.0 to 18.8.
+**Shift index trend (Mann–Kendall):** increasing (*z* = 1.58, *p* = 0.1147) — borderline; period means actually fell from 20.0 to 18.7.
 
 **Segmented regression (detection share, break = 2020):**
 - Pre-2020 slope: 0.0328 /year
-- Level shift at 2020: -0.0221
-- Post-2020 slope: 0.0157 /year (*R²* = 0.479)
+- Level shift at 2020: -0.0511
+- Post-2020 slope: 0.0331 /year (*R²* = 0.506)
 
-**Segmented regression (detection share, break = 2022):**
-- Post-LLM slope: -0.0077 /year (negative → plateau/decline after LLM era)
-- Slope change at 2022: -0.0352 (*R²* = 0.490)
+**Segmented regression (detection share, break = 2023):**
+- Post-LLM slope: 0.0162 /year (negative → plateau/decline after LLM era)
+- Slope change at 2023: -0.0120 (*R²* = 0.501)
 
 **Chi-square tests (theme × period):**
-- Pre-2020 vs. Post-2020: χ² = 7.1, *p* = 0.131 (ns; small pre-2020 *n*)
-- Pre-2020 vs. Post-LLM: χ² = 35.6, *p* = 3.50e-07, Cramér's *V* = 0.106
-- Post-2020 vs. Post-LLM: χ² = 26.9, *p* = 2.11e-05
+- Pre-2020 vs. Post-2020: χ² = 9.2, *p* = 0.056 (ns; small pre-2020 *n*)
+- Pre-2020 vs. Post-LLM: χ² = 39.8, *p* = 4.74e-08, Cramér's *V* = 0.120
+- Post-2020 vs. Post-LLM: χ² = 24.5, *p* = 6.45e-05
 
 ---
 
@@ -116,7 +116,7 @@ BERTopic (UMAP + HDBSCAN, precomputed SBERT embeddings) identified **2** stable 
 
 4. **Credibility and diffusion** were more prominent in the early, smaller corpus (pre-2020) when survey/diffusion-model papers dominated; they were subsequently overshadowed by ML detection output.
 
-5. **Post-LLM inflection (≥2022):** segmented regression shows detection share plateauing (slope -0.008/yr). Early 2026 data suggest literacy may be re-emerging as LLM-era interventions proliferate.
+5. **Post-LLM inflection (≥2023):** segmented regression shows detection share plateauing (slope 0.016/yr). Early 2026 data suggest literacy may be re-emerging as LLM-era interventions proliferate.
 
 6. **Methodological caveat:** 73% SBERT–keyword agreement; single-label assignment undercounts multi-theme papers (e.g., detection + literacy hybrids). Multi-label transformer classification is recommended for RQ3 integration analysis.
 

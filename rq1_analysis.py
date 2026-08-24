@@ -38,7 +38,8 @@ FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 EMBED_CACHE = OUT_DIR / "doc_embeddings.npy"
-POST_LLM_YEAR = 2022  # ChatGPT release (Nov 2022)
+POST_LLM_YEAR = 2023
+LAST_COMPLETE_YEAR = 2025  # 2026 is partially indexed (data through 23 May 2026); excluded from trend inference  # ChatGPT release (Nov 2022)
 COVID_YEAR = 2020
 RANDOM_STATE = 42
 
@@ -117,7 +118,7 @@ THEME_KEYWORDS: dict[str, list[str]] = {
 PERIOD_LABELS = {
     "pre_2020": "Pre-2020",
     "post_2020": "Post-2020",
-    "post_2022": "Post-LLM (≥2022)",
+    "post_2022": "Post-LLM (≥2023)",
 }
 
 # Seaborn / matplotlib style
@@ -340,7 +341,7 @@ def plot_theme_share_lines(yearly: pd.DataFrame, path: Path) -> None:
     ax.axvline(COVID_YEAR, color="gray", ls="--", lw=1.2, alpha=0.8)
     ax.axvline(POST_LLM_YEAR, color="gray", ls=":", lw=1.2, alpha=0.8)
     ax.text(COVID_YEAR + 0.1, 0.92, "2020", fontsize=10, color="gray")
-    ax.text(POST_LLM_YEAR + 0.1, 0.86, "2022 (LLM)", fontsize=10, color="gray")
+    ax.text(POST_LLM_YEAR + 0.1, 0.86, "2023 (LLM)", fontsize=10, color="gray")
     ax.set_ylabel("Primary theme share (SBERT)")
     ax.set_xlabel("Publication year")
     ax.set_title("RQ1: Thematic composition of misinformation research over time")
@@ -370,13 +371,21 @@ def plot_stacked_area(yearly: pd.DataFrame, path: Path) -> None:
 
 
 def plot_shift_index(yearly: pd.DataFrame, path: Path) -> None:
+    yc = yearly[yearly["Year"] <= LAST_COMPLETE_YEAR]
     fig, ax = plt.subplots(figsize=(12, 5))
     sns.regplot(
-        data=yearly, x="Year", y="mean_shift_index",
+        data=yc, x="Year", y="mean_shift_index",
         scatter_kws={"s": 80, "color": "#4C72B0", "edgecolor": "white"},
         line_kws={"color": "#C44E52", "lw": 2.5},
         ax=ax,
     )
+    part = yearly[yearly["Year"] > LAST_COMPLETE_YEAR]
+    if len(part):
+        ax.scatter(part["Year"], part["mean_shift_index"], s=90, facecolors="none",
+                   edgecolors="gray", linewidths=1.8, zorder=5)
+        for _, rr in part.iterrows():
+            ax.annotate(f"{int(rr['Year'])} (partial)", (rr["Year"], rr["mean_shift_index"]),
+                        textcoords="offset points", xytext=(8, -4), fontsize=9, color="gray")
     ax.axvline(COVID_YEAR, color="gray", ls="--", alpha=0.7)
     ax.axvline(POST_LLM_YEAR, color="gray", ls=":", alpha=0.7)
     ax.set_ylabel("Shift index (non-detection / detection score ratio)")
@@ -430,7 +439,7 @@ def plot_score_heatmap(yearly: pd.DataFrame, path: Path) -> None:
     mat.columns = THEMES
     fig, ax = plt.subplots(figsize=(11, 7))
     sns.heatmap(mat.T, cmap="viridis", annot=False, linewidths=0.3, ax=ax)
-    ax.set_title("Mean SBERT theme probability by year")
+    ax.set_title("Mean SBERT theme score by year")
     ax.set_xlabel("Publication year")
     ax.set_ylabel("Theme")
     fig.savefig(path)
@@ -522,7 +531,7 @@ def build_report(metrics: dict, yearly: pd.DataFrame, df: pd.DataFrame) -> str:
 
 ## 4.1 Analytical design
 
-**Research question.** RQ1 asks whether the misinformation literature has reoriented from **automated detection** toward **credibility assessment, verification/fact-checking, literacy interventions, and diffusion/spread dynamics**, with particular acceleration after the COVID-19 infodemic (2020) and the post-LLM era (≥2022).
+**Research question.** RQ1 asks whether the misinformation literature has reoriented from **automated detection** toward **credibility assessment, verification/fact-checking, literacy interventions, and diffusion/spread dynamics**, with particular acceleration after the COVID-19 infodemic (2020) and the post-LLM era (≥2023).
 
 **Corpus.** *N* = {metrics['n_documents']:,} Scopus records (2011–2026), preprocessed as described in Section 3.
 
@@ -546,7 +555,7 @@ Five themes were defined *a priori*: Detection, Credibility, Verification, Liter
 
 Contrary to a simple "away from detection" narrative, SBERT primary-theme assignment shows **detection share rising** from {pre_det:.1%} (pre-2020, *n*={len(pre)}) to {post22_det:.1%} (post-LLM ≥2022, *n*={len(post22)}), peaking at {y25['share_Detection']:.1%} in 2025 (*n*={int(y25['N'])}). Non-detection themes collectively fell from {1-pre_det:.1%} to {1-post22_det:.1%}.
 
-| Metric | Pre-2020 | Post-2020 (≥2020) | Post-LLM (≥2022) |
+| Metric | Pre-2020 | Post-2020 (≥2020) | Post-LLM (≥2023) |
 |--------|----------|-------------------|------------------|
 | Detection (primary share) | {pre_det:.1%} | {det_share(df[df['Year']>=2020]):.1%} | {post22_det:.1%} |
 | Literacy (primary share) | {(pre['primary_theme']=='Literacy').mean():.1%} | {(df[df['Year']>=2020]['primary_theme']=='Literacy').mean():.1%} | {(post22['primary_theme']=='Literacy').mean():.1%} |
@@ -555,13 +564,13 @@ Contrary to a simple "away from detection" narrative, SBERT primary-theme assign
 
 ### Primary theme shares by period
 
-| Theme | Pre-2020 | Post-LLM (≥2022) | Δ |
+| Theme | Pre-2020 | Post-LLM (≥2023) | Δ |
 |-------|----------|------------------|---|
 {theme_rows}
 
 ### Mean SBERT theme probabilities (soft scores)
 
-| Theme | Pre-2020 | Post-LLM (≥2022) | Δ |
+| Theme | Pre-2020 | Post-LLM (≥2023) | Δ |
 |-------|----------|------------------|---|
 {score_rows}
 
@@ -580,9 +589,9 @@ Contrary to a simple "away from detection" narrative, SBERT primary-theme assign
 - Level shift at 2020: {seg20['level_shift']:+.4f}
 - Post-2020 slope: {seg20['post_slope']:.4f} /year (*R²* = {seg20['r_squared']:.3f})
 
-**Segmented regression (detection share, break = 2022):**
+**Segmented regression (detection share, break = 2023):**
 - Post-LLM slope: {seg22['post_slope']:.4f} /year (negative → plateau/decline after LLM era)
-- Slope change at 2022: {seg22['slope_change']:+.4f} (*R²* = {seg22['r_squared']:.3f})
+- Slope change at 2023: {seg22['slope_change']:+.4f} (*R²* = {seg22['r_squared']:.3f})
 
 **Chi-square tests (theme × period):**
 - Pre-2020 vs. Post-2020: χ² = {metrics['chi_square_tests'][0]['chi2']:.1f}, *p* = {metrics['chi_square_tests'][0]['p_value']:.3f} (ns; small pre-2020 *n*)
@@ -623,7 +632,7 @@ BERTopic (UMAP + HDBSCAN, precomputed SBERT embeddings) identified **{metrics['b
 
 4. **Credibility and diffusion** were more prominent in the early, smaller corpus (pre-2020) when survey/diffusion-model papers dominated; they were subsequently overshadowed by ML detection output.
 
-5. **Post-LLM inflection (≥2022):** segmented regression shows detection share plateauing (slope {seg22['post_slope']:.3f}/yr). Early 2026 data suggest literacy may be re-emerging as LLM-era interventions proliferate.
+5. **Post-LLM inflection (≥2023):** segmented regression shows detection share plateauing (slope {seg22['post_slope']:.3f}/yr). Early 2026 data suggest literacy may be re-emerging as LLM-era interventions proliferate.
 
 6. **Methodological caveat:** 73% SBERT–keyword agreement; single-label assignment undercounts multi-theme papers (e.g., detection + literacy hybrids). Multi-label transformer classification is recommended for RQ3 integration analysis.
 
@@ -680,10 +689,12 @@ def main() -> None:
         chi_square_period(df, "pre_2020", "post_2022"),
         chi_square_period(df, "post_2020", "post_2022"),
     ]
-    mk_det = mann_kendall_test(yearly["share_Detection"].values)
-    mk_shift = mann_kendall_test(yearly["mean_shift_index"].values)
-    seg20 = segmented_regression(yearly["Year"].values, yearly["share_Detection"].values, COVID_YEAR)
-    seg22 = segmented_regression(yearly["Year"].values, yearly["share_Detection"].values, POST_LLM_YEAR)
+    # Restrict trend inference to complete calendar years (avoid partial-2026 bias)
+    yearly_c = yearly[yearly["Year"] <= LAST_COMPLETE_YEAR]
+    mk_det = mann_kendall_test(yearly_c["share_Detection"].values)
+    mk_shift = mann_kendall_test(yearly_c["mean_shift_index"].values)
+    seg20 = segmented_regression(yearly_c["Year"].values, yearly_c["share_Detection"].values, COVID_YEAR)
+    seg22 = segmented_regression(yearly_c["Year"].values, yearly_c["share_Detection"].values, POST_LLM_YEAR)
 
     u_stat, u_p = mannwhitneyu(
         df.loc[df["period"] == "pre_2020", "shift_index"],

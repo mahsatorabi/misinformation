@@ -94,9 +94,9 @@
 
 ## 6.3 Statistical tests
 
-**Integration × period:** χ² = 7.1, *p* = 2.84e-02, Cramér's *V* = 0.044
+**Integration × period:** χ² = 19.8, *p* = 5.00e-05, Cramér's *V* = 0.074
 
-**Pre-2020 vs. Post-LLM integration (Mann–Whitney on entropy):** *p* = 0.9395
+**Pre-2020 vs. Post-LLM integration (Mann–Whitney on entropy):** *p* = 0.9722
 
 **Embedding centroid similarity** (Detection–Credibility): 0.765 — moderate semantic overlap despite siloed primary labels.
 
@@ -104,7 +104,7 @@
 
 ## 6.4 Temporal pattern
 
-Integration rate 61.6% (pre-2020) → 54.7% (post-LLM), indicating **increasing siloing** as detection-focused ML papers scale — despite corpus-wide health/COVID bridge terms.
+Integration rate 61.6% (pre-2020) → 53.3% (post-LLM), indicating **increasing siloing** as detection-focused ML papers scale — despite corpus-wide health/COVID bridge terms.
 
 ---
 
@@ -134,7 +134,7 @@ Integration rate 61.6% (pre-2020) → 54.7% (post-LLM), indicating **increasing 
 
 4. **Bridge concepts:** health, covid, ai, video, fact, post — terms spanning all four theme profiles; network betweenness highlights `health`, `covid`, `detection`, `literacy` as connectors.
 
-5. **Post-2022 siloing intensifies** — integration fell as detection papers dominated (χ² period *p* = 0.028).
+5. **Post-2022 siloing intensifies** — integration fell as detection papers dominated (χ² period *p* = 0.000).
 
 6. **Implication** — the field needs explicit **Detection–Literacy** and **Detection–Credibility** hybrid frameworks; bridge terms exist but are not systematically leveraged.
 

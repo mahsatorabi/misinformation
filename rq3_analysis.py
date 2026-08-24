@@ -40,7 +40,7 @@ THEMES = ["Detection", "Credibility", "Literacy", "Diffusion"]
 ALL_THEMES = ["Detection", "Credibility", "Verification", "Literacy", "Diffusion"]
 SCORE_THRESHOLD = 0.15  # min SBERT prob for secondary theme membership
 COVID_YEAR = 2020
-POST_LLM_YEAR = 2022
+POST_LLM_YEAR = 2023
 RANDOM_STATE = 42
 MIN_COWORD_FREQ = 8
 TOP_NETWORK_NODES = 250
@@ -56,7 +56,7 @@ BRIDGE_SEEDS = [
 PERIOD_LABELS = {
     "pre_2020": "Pre-2020",
     "post_2020": "Post-2020",
-    "post_2022": "Post-LLM (≥2022)",
+    "post_2022": "Post-LLM (≥2023)",
 }
 
 sns.set_theme(style="whitegrid", context="talk", font_scale=0.85)

@@ -7,26 +7,29 @@
   "mean_entropy": 0.8893435220685852,
   "silhouette": 0.107880599796772,
   "chi_square_period": {
-    "chi2": 7.119637647973262,
-    "p_value": 0.02844397761384794,
-    "cramers_v": 0.04433581767455846,
+    "chi2": 19.808029928153378,
+    "p_value": 4.9973636375822885e-05,
+    "cramers_v": 0.07395140316356497,
     "table": {
       "0": {
-        "post_2020": 183,
-        "post_2022": 1339,
+        "post_2020": 336,
+        "post_2022": 1186,
         "pre_2020": 83
       },
       "1": {
-        "post_2020": 270,
-        "post_2022": 1614,
+        "post_2020": 531,
+        "post_2022": 1353,
         "pre_2020": 133
       }
     }
   },
-  "mw_entropy_p": 0.9394610439448494,
+  "mw_entropy_p": 0.9721715195159129,
   "centroid_det_cred": 0.7645887136459351,
   "integrated_pre2020": 0.6157407407407407,
-  "integrated_post2022": 0.5465628174737555,
+  "integrated_post2022": 0.5328869633714061,
+  "detection_siloed_rate": 0.6449912126537786,
+  "det_lit_coactivation": 0.05080066261733849,
+  "cred_diff_coactivation": 0.24268360022087246,
   "top_pairs": [
     {
       "theme_a": "Credibility",
@@ -90,8 +93,5 @@
       "Literacy": 0.8020719885826111,
       "Diffusion": 1.0
     }
-  },
-  "detection_siloed_rate": 0.6449912126537787,
-  "det_lit_coactivation": 0.0508006626173384,
-  "cred_diff_coactivation": 0.2426836002208724
+  }
 }

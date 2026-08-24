@@ -6,137 +6,137 @@
   "chi_square_tests": [
     {
       "comparison": "pre_2020_vs_post_2020",
-      "chi2": 7.085210765101138,
-      "p_value": 0.13145316345006428,
+      "chi2": 9.191523896826121,
+      "p_value": 0.05648656638981112,
       "dof": 4,
-      "cramers_v": 0.10291136248152771,
+      "cramers_v": 0.0921254308588013,
       "contingency": {
         "Credibility": {
-          "post_2020": 127,
+          "post_2020": 204,
           "pre_2020": 56
         },
         "Detection": {
-          "post_2020": 174,
+          "post_2020": 368,
           "pre_2020": 77
         },
         "Diffusion": {
-          "post_2020": 64,
+          "post_2020": 128,
           "pre_2020": 48
         },
         "Literacy": {
-          "post_2020": 83,
+          "post_2020": 159,
           "pre_2020": 33
         },
         "Verification": {
-          "post_2020": 5,
+          "post_2020": 8,
           "pre_2020": 2
         }
       }
     },
     {
       "comparison": "pre_2020_vs_post_2022",
-      "chi2": 35.598778055761734,
-      "p_value": 3.4991881829693545e-07,
+      "chi2": 39.80988118741771,
+      "p_value": 4.7385238981801375e-08,
       "dof": 4,
-      "cramers_v": 0.1059879338080246,
+      "cramers_v": 0.12020835086605865,
       "contingency": {
         "Credibility": {
-          "post_2022": 580,
+          "post_2022": 503,
           "pre_2020": 56
         },
         "Detection": {
-          "post_2022": 1456,
+          "post_2022": 1262,
           "pre_2020": 77
         },
         "Diffusion": {
-          "post_2022": 321,
+          "post_2022": 257,
           "pre_2020": 48
         },
         "Literacy": {
-          "post_2022": 562,
+          "post_2022": 486,
           "pre_2020": 33
         },
         "Verification": {
-          "post_2022": 34,
+          "post_2022": 31,
           "pre_2020": 2
         }
       }
     },
     {
       "comparison": "post_2020_vs_post_2022",
-      "chi2": 26.87391484943079,
-      "p_value": 2.108041772920177e-05,
+      "chi2": 24.461532854524933,
+      "p_value": 6.454024857867234e-05,
       "dof": 4,
-      "cramers_v": 0.08882662199770314,
+      "cramers_v": 0.08474605923025112,
       "contingency": {
         "Credibility": {
-          "post_2020": 127,
-          "post_2022": 580
+          "post_2020": 204,
+          "post_2022": 503
         },
         "Detection": {
-          "post_2020": 174,
-          "post_2022": 1456
+          "post_2020": 368,
+          "post_2022": 1262
         },
         "Diffusion": {
-          "post_2020": 64,
-          "post_2022": 321
+          "post_2020": 128,
+          "post_2022": 257
         },
         "Literacy": {
-          "post_2020": 83,
-          "post_2022": 562
+          "post_2020": 159,
+          "post_2022": 486
         },
         "Verification": {
-          "post_2020": 5,
-          "post_2022": 34
+          "post_2020": 8,
+          "post_2022": 31
         }
       }
     }
   ],
   "mann_kendall": {
     "detection_share": {
-      "S": 62.0,
-      "z": 2.9080608971990567,
-      "p_value": 0.003636775102385803,
+      "S": 59.0,
+      "z": 3.0498167958877898,
+      "p_value": 0.002289809980279278,
       "trend": "increasing"
     },
     "shift_index": {
-      "S": 42.0,
-      "z": 1.9545983079534643,
-      "p_value": 0.050630501200187306,
+      "S": 31.0,
+      "z": 1.5774914461488567,
+      "p_value": 0.11468248877800025,
       "trend": "increasing"
     }
   },
   "segmented_regression_2020": {
     "break_year": 2020,
-    "intercept": 0.4291945923828573,
-    "pre_slope": 0.03283968333606804,
-    "level_shift": -0.022081633840204524,
-    "slope_change": -0.017183149436385416,
-    "post_slope": 0.015656533899682627,
-    "r_squared": 0.4790042158006993
+    "intercept": 0.42919459238285734,
+    "pre_slope": 0.03283968333606819,
+    "level_shift": -0.05114227245878329,
+    "slope_change": 0.0002532337347614607,
+    "post_slope": 0.03309291707082965,
+    "r_squared": 0.50580531244522
   },
   "segmented_regression_2022": {
-    "break_year": 2022,
-    "intercept": 0.4513779199718523,
-    "pre_slope": 0.027529444066275218,
-    "level_shift": 0.04709453056803664,
-    "slope_change": -0.03523270016638651,
-    "post_slope": -0.007703256100111289,
-    "r_squared": 0.48990293683818686
+    "break_year": 2023,
+    "intercept": 0.4846477353196523,
+    "pre_slope": 0.028191794598758858,
+    "level_shift": 0.010093228048455844,
+    "slope_change": -0.011979287367900453,
+    "post_slope": 0.016212507230858403,
+    "r_squared": 0.500555737833454
   },
   "mann_whitney_shift": {
-    "statistic": 367821.0,
-    "p_value": 0.9999173879623413
+    "statistic": 318360.0,
+    "p_value": 0.9999582171440125
   },
   "bertopic_n_topics": 2,
   "period_detection_shares": {
     "pre_2020": 0.35648148148148145,
     "post_2020": 0.47856723429242515,
-    "post_2022": 0.49305790721300374
+    "post_2022": 0.4970460811343048
   },
   "period_shift_index_mean": {
     "pre_2020": 19.998258590698242,
     "post_2020": 18.612869262695312,
-    "post_2022": 18.819198608398438
+    "post_2022": 18.663766860961914
   }
 }
